@@ -120,6 +120,17 @@ The intended result is an interconnected platform economy: value earned in one A
 
 This is a global product direction. A coherent global financial model must accommodate different currencies, payment networks, partners, and market operating requirements without assuming that every capability is available in every jurisdiction. The vision does not select a custody arrangement, financial institution, payment provider, regulatory classification, or initial market. Those matters require separate definition and validation.
 
+### One financial experience, multiple underlying arrangements
+
+The user-facing product should present one coherent Axiely financial experience. The infrastructure behind it may use different arrangements where the transaction, account type, or market requires them; users should not have to navigate separate wallet products merely because different providers or custody models are involved.
+
+The approved product direction includes three underlying modes:
+- **Provider-connected payments:** initiate or coordinate payments through external providers without necessarily maintaining a customer-held balance, including linked bank or card payments and provider checkout.
+- **Partner-backed financial accounts:** expose account and balance management through Axiely while funds are held by a financial institution or authorised partner. This may include local or international accounts, receiving, holding, eligible card spending, conversion, and transfers.
+- **Axiely stored-value accounts:** provide stored-value functionality only where a user journey genuinely requires it and the operating arrangement permits it, including eligible funding, holding, spending, internal transfers, and platform earnings.
+
+These modes are complementary, not three separate wallet products. Each account and transaction must make its underlying arrangement and the party holding or controlling funds explicit. Partner-backed funds must not be presented as funds held by Axiely, and a payment interface must not imply a stored-value account. The product should not force stored value where direct payment or a partner-backed account is more appropriate. This direction does not decide which mode applies to every journey, nor does it approve a particular provider, custody model, regulated activity, technical design, or market.
+
 ## Identity and verification
 
 HDIP (Hybrid Decentralised Identity Passport) is intended to provide an identity and credential verification foundation for verified participation and monetisation eligibility. Different roles may require additional credentials: an individual, creator, merchant, restaurant, driver, professional, or organisation should not all be treated as identical verification cases.
