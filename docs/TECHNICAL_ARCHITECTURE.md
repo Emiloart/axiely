@@ -186,6 +186,23 @@ Do not assume one media provider or protocol will satisfy every workflow. Valida
 7. Establish reliability, security, privacy, performance, and cost targets.
 8. Validate the technology choices against team skills, hiring availability, operational capacity, and target markets.
 
-## 11. Change control
+## 11. Financial domain architecture constraints
+
+The financial product direction is defined by D-033 through D-036 and the dedicated [Financial Value Model](FINANCIAL_VALUE_MODEL.md) and [Financial Transaction Orchestration](FINANCIAL_TRANSACTION_ORCHESTRATION.md) documents. These documents establish product and architectural constraints; they do not approve a provider, custody structure, regulated activity, database topology, or implementation stack.
+
+The architecture must preserve the following boundaries:
+
+- Financial arrangement, entitlement, holder/controller, currency, availability state, restriction, provenance, and permitted operation are separate domain dimensions.
+- The authoritative ledger controls internal spendability and financial postings; caches, queues, client state, and analytics projections cannot authorise spending.
+- Provider-specific identifiers and APIs remain behind integration boundaries. Axiely account and transaction identities remain platform-owned, with explicit external-reference mappings.
+- Material transactions use durable state transitions, stable operation identifiers, idempotency, verified evidence, reconciliation, and recoverable exception handling.
+- Reservations are distinct from final debits, settlement, and release. Unknown external outcomes remain pending until resolved; timeouts are not proof of failure.
+- Financial and fulfilment domains retain ownership of their authoritative state. A settlement coordinator orchestrates through domain contracts rather than directly mutating another domain's records.
+- Cross-domain transaction completion must not be described as atomic unless the selected protocol demonstrates that property.
+- Any provisional availability before final settlement is a separately approved risk-bearing product policy, not a default technical optimisation.
+
+The detailed financial ledger model, transaction state machines, provider protocols, reconciliation topology, and service boundaries remain subject to domain specifications and technical validation.
+
+## 12. Change control
 
 A technology listed as a candidate is not an approved dependency. A decision becomes approved only when its rationale, alternatives, consequences, validation evidence, and owner/status are recorded in the decision register. Product requirements must not be silently weakened to accommodate a preferred framework.
