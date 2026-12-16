@@ -490,6 +490,8 @@ The intended experience is interconnected: eligible creator earnings may be used
 
 The terms wallet, stored value, payment processing, transfers, custody, escrow, and settlement describe distinct activities. The product scope does not predetermine which party legally holds funds or performs regulated activities. Those operating arrangements, and the capabilities available in each market, remain subject to separate product, legal, partner, and technical definition.
 
+The financial value model, including the separation of arrangements, entitlements, holders, availability states, restrictions, and permitted operations, is defined in [Financial Value Model](FINANCIAL_VALUE_MODEL.md). Transaction lifecycle, reservation, evidence, settlement, idempotency, and recovery principles are defined in [Financial Transaction Orchestration](FINANCIAL_TRANSACTION_ORCHESTRATION.md).
+
 
 ## 10. Creator economy and monetisation
 
