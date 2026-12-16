@@ -41,22 +41,19 @@ The initial installation should remain lean to reduce onboarding time. Users sho
 2. Video publishing, discovery, and viewing.
 3. Music, podcasts, and audiobooks.
 4. Live streaming.
-5. Verified product marketplace and managed commerce.
-6. Restaurants, food ordering, and delivery.
-7. On-demand services and appointment booking.
-8. Transportation and mobility.
-9. Meetings and collaboration.
-10. Events, movie parties, and conferences.
-11. Finance, payments, and transaction services.
-12. Creator economy and monetisation.
-13. Advertising and business promotion.
-14. Search, discovery, and recommendations.
-15. Trust, safety, verification, and governance.
-16. Notifications and communications infrastructure.
-17. Platform administration and operations.
-18. Security, privacy, and technical infrastructure.
-19. AI-powered platform intelligence.
-20. Accessibility, localisation, and global operations.
+5. Commerce and services, encompassing product marketplace and managed commerce, restaurants and food ordering, delivery, on-demand services, transportation, dispatch-rider bookings, and travel/flight bookings.
+6. Meetings and collaboration.
+7. Events, movie parties, and conferences.
+8. Finance, payments, and transaction services.
+9. Creator economy and monetisation.
+10. Advertising and business promotion.
+11. Search, discovery, and recommendations.
+12. Trust, safety, verification, and governance.
+13. Notifications and communications infrastructure.
+14. Platform administration and operations.
+15. Security, privacy, and technical infrastructure.
+16. AI-powered platform intelligence.
+17. Accessibility, localisation, and global operations.
 
 ## Marketplace thesis
 
