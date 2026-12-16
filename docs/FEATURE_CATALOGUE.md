@@ -390,7 +390,17 @@ This domain brings product commerce, food and restaurant ordering, on-demand ser
 
 Axiely's finance domain is intended to operate as a connected financial system for the economic activity taking place across the platform, not merely as a wallet attached to an application. It should connect individuals, creators, merchants, service providers, customers, and organisations through coherent financial accounts, transaction records, payment flows, earnings, settlements, and financial administration.
 
-The capabilities below describe the long-term product scope. They do not approve a particular custody model, financial institution, payment provider, regulatory classification, technical implementation, or launch market.
+The capabilities below describe the long-term product scope. The approved product direction is one unified financial experience supported by multiple underlying account and payment arrangements, used only where a user journey or operational requirement calls for them. This does not select particular institutions, providers, custody arrangements, regulatory classifications, technical implementation, or launch markets.
+
+### Unified financial experience and underlying arrangements
+
+Users should experience one coherent Axiely financial destination rather than separate wallets for different infrastructure models. The underlying arrangement may vary by transaction, financial account type, and market. Three modes are within the approved product direction:
+
+1. **Provider-connected payments:** Axiely initiates or coordinates a payment through an external provider without necessarily maintaining a customer-held balance. Examples include direct bank-account or linked-card payments, provider checkout for an order, and recording payment confirmation and transaction status.
+2. **Partner-backed financial accounts:** Users view and manage financial accounts or balances through Axiely while the funds are held by a relevant financial institution or authorised partner. Potential capabilities include local and international currency accounts, receiving payments, holding partner-backed balances, eligible card spending, conversion, and transfers.
+3. **Axiely stored-value accounts:** Where a user journey genuinely requires stored value and the operating arrangement permits it, Axiely supports eligible value for funding, holding, spending within supported experiences, internal transfers between eligible users, and receipt or use of eligible platform earnings.
+
+These modes can coexist across the platform but must not be conflated. Each financial account and transaction must identify its underlying arrangement, the party holding or controlling funds, and the applicable status. A partner-backed balance must not be represented as funds held by Axiely; a payment interface must not imply that a stored-value account exists. Do not introduce a mode unless a user journey or operational requirement justifies it. Direct payment and partner-backed accounts should be used where they are more appropriate than stored value, and partner-backed accounts should remain first-class parts of the experience.
 
 ### Identity and financial accounts
 - Financial accounts associated with the platform's individual and organisation account model.
