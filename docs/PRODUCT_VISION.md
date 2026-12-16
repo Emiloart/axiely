@@ -101,6 +101,25 @@ The business should not depend exclusively on advertising or premium subscriptio
 
 Pricing must be transparent. Convenience fees or commissions should correspond to a clear service or value and must not undermine trust.
 
+## Financial ecosystem thesis
+
+Finance is intended to be a connected system supporting the economic activity that takes place across Axiely, not simply a wallet attached to the application. Individuals, creators, merchants, service providers, customers, and organisations should be able to participate in a coherent financial environment that connects their activity, earnings, payments, obligations, and settlements.
+
+The long-term direction includes:
+- Financial accounts and wallet experiences connected to individual and organisation identities, with clear account contexts and scoped permissions.
+- A financial ledger and accounting model that provides authoritative, traceable records of transactions, account movements, obligations, fees, earnings, and settlements.
+- Payment collection, transfers, deposits, withdrawals, recurring payments, refunds, reversals, and payment orchestration.
+- Transaction allocation and automatic splits among parties entitled to proceeds, including merchants, creators, collaborators, service providers, delivery participants, and the platform where applicable.
+- Conditional financial obligations and releases linked to fulfilment, milestones, attendance, or other defined transaction events.
+- Connected commerce, creator, service-provider, and event earnings, with the ability to use eligible funds across supported Axiely experiences.
+- Organisation treasury capabilities, including budgets, financial roles, approvals, expenditure, payroll-related workflows, and reporting.
+- Multi-currency and cross-border financial experiences, supported by appropriate local payment methods, financial networks, and market integrations.
+- Financial intelligence, reporting, reconciliation, risk monitoring, dispute handling, and operational controls.
+
+The intended result is an interconnected platform economy: value earned in one Axiely experience can, where supported, be used in another; businesses and service providers can receive and manage proceeds; and organisations can administer their financial activity within the same environment.
+
+This is a global product direction. A coherent global financial model must accommodate different currencies, payment networks, partners, and market operating requirements without assuming that every capability is available in every jurisdiction. The vision does not select a custody arrangement, financial institution, payment provider, regulatory classification, or initial market. Those matters require separate definition and validation.
+
 ## Identity and verification
 
 HDIP (Hybrid Decentralised Identity Passport) is intended to provide an identity and credential verification foundation for verified participation and monetisation eligibility. Different roles may require additional credentials: an individual, creator, merchant, restaurant, driver, professional, or organisation should not all be treated as identical verification cases.
