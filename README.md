@@ -16,7 +16,7 @@ The intended experience spans:
 - Video, music, podcasts, audiobooks, and live streaming
 - Commerce and services: verified product marketplace, restaurants and food ordering, delivery, on-demand services, transportation, dispatch-rider bookings, and travel/flight bookings
 - Meetings, collaboration, events, movie parties, and conferences
-- Payments, creator earnings, merchant settlements, and other financial capabilities
+- A connected financial system spanning accounts, wallets, ledger and accounting, payments, transaction orchestration, commerce settlements, creator and service earnings, organisation treasury, cross-border finance, and financial intelligence
 - Shared trust, safety, identity, privacy, search, and AI infrastructure
 
 ## Identity and verification
