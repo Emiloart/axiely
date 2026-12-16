@@ -131,6 +131,8 @@ The approved product direction includes three underlying modes:
 
 These modes are complementary, not three separate wallet products. Each account and transaction must make its underlying arrangement and the party holding or controlling funds explicit. Partner-backed funds must not be presented as funds held by Axiely, and a payment interface must not imply a stored-value account. The product should not force stored value where direct payment or a partner-backed account is more appropriate. This direction does not decide which mode applies to every journey, nor does it approve a particular provider, custody model, regulated activity, technical design, or market.
 
+The financial value model separates the underlying arrangement from entitlement, holder/controller, currency, availability state, restrictions, provenance, and permitted operations. A displayed balance is not automatically spendable across every Axiely experience. Cross-experience use depends on the relevant account capabilities, user authority, transaction, currency, and market. Material transactions require explicit, recoverable orchestration with verified evidence, idempotency, and reconciliation. The detailed principles are recorded in [Financial Value Model](FINANCIAL_VALUE_MODEL.md) and [Financial Transaction Orchestration](FINANCIAL_TRANSACTION_ORCHESTRATION.md).
+
 ## Identity and verification
 
 HDIP (Hybrid Decentralised Identity Passport) is intended to provide an identity and credential verification foundation for verified participation and monetisation eligibility. Different roles may require additional credentials: an individual, creator, merchant, restaurant, driver, professional, or organisation should not all be treated as identical verification cases.
