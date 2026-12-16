@@ -38,6 +38,8 @@ This document separates current direction from matters that still require invest
 | D-032 | Media-critical client capabilities | Background audio, offline video, live streaming, synchronised watch experiences, media-session integration, downloads, and lifecycle behaviour must be evaluated as core native-platform requirements. | Confirmed architectural constraint |
 | D-033 | Financial ecosystem | Finance is a connected platform system spanning financial accounts and wallets, ledger and accounting, payments and transfers, transaction orchestration and conditional flows, commerce finance, creator and service earnings, organisation treasury, cross-border and multi-currency finance, and financial intelligence and operations. Eligible value should be usable across supported Axiely experiences. | Confirmed product direction; detailed model open |
 | D-034 | Unified hybrid financial experience | Axiely presents one coherent financial experience supported by three complementary underlying modes: provider-connected payments, partner-backed financial accounts, and Axiely stored-value accounts. Use each only where a user journey or operational requirement justifies it; make the underlying arrangement and fund-holding party explicit for every account and transaction. | Confirmed product direction; journey mapping and operating details open |
+| D-035 | Financial value model and spendability | Distinguish financial arrangement from entitlement, holder/controller, currency, availability state, restrictions, provenance, and permitted operations. Spendability depends on the specific arrangement and account capabilities, user authority, transaction, currency, and market. Cross-experience spendability is an explicit platform capability, not an automatic property of every displayed balance. | Confirmed product principles; detailed capability and operating rules open |
+| D-036 | Financial transaction orchestration | Material financial transactions use explicit, recoverable workflows with reservations where required, verified evidence before settlement or release, first-class unknown outcomes, idempotent operations, reconciliation, and defined failure recovery. Unreleased value is not ordinarily spendable; provisional access requires a separate risk-bearing decision. | Confirmed product and architectural principles; detailed state machines and risk policies open |
 
 ## Open product questions
 
@@ -95,6 +97,18 @@ This document separates current direction from matters that still require invest
 ### Finance and monetisation
 
 The financial ecosystem scope is confirmed at the product-direction level. The following questions concern its detailed operating, policy, and technical definition; they do not narrow the approved long-term scope.
+
+#### Financial value, spendability, and transaction orchestration
+- Which account and transaction capabilities are enabled for each financial arrangement, currency, user/organisation role, and market?
+- Which value states and restrictions must be exposed to users, and how should they be labelled consistently?
+- Can any earnings or proceeds become provisionally spendable before final settlement, and who would bear the loss under each eligible arrangement?
+- What evidence is required to release funds for each marketplace, food, booking, service, event, subscription, creator, and transfer journey?
+- Which transaction categories require reservations, and what are their expiry, extension, consumption, and release rules?
+- What are the state machines, retry policies, timeout rules, cancellation conditions, compensation paths, and manual exception procedures for each transaction category?
+- Which external provider events and statements are authoritative for reconciliation, and how are unknown outcomes resolved safely?
+- What exposure limits, reserves, guarantees, liquidity, insurance, or other controls would be required before any provisional-access product is considered?
+- What are the permitted shortfall-recovery and offset mechanisms, and what contractual and legal basis supports each?
+- What are the account migration, consent, notice, reconciliation, and unsettled-transaction requirements when a financial provider or operating arrangement changes?
 
 #### Financial accounts, identity, and authority
 - How do financial accounts map to individual and organisation accounts, and how are personal and organisation contexts kept distinct?
