@@ -188,9 +188,13 @@ This catalogue preserves the feature ideas discussed so far. Inclusion means the
 - Stream recording and replay publishing.
 - Audience and revenue analytics.
 
-## 6. Product marketplace and commerce
+## 6. Commerce and services
 
-### Buyer experience
+This domain brings product commerce, food and restaurant ordering, on-demand services, transportation, dispatch, and travel bookings under one commercial and service ecosystem. Each category may have its own dedicated discovery, booking, fulfilment, and operational workflows.
+
+### Product marketplace and commerce
+
+#### Buyer experience
 - Product catalogues and categories.
 - Search, filters, and sorting.
 - Product recommendations and comparisons.
@@ -203,7 +207,7 @@ This catalogue preserves the feature ideas discussed so far. Inclusion means the
 - Orders, tracking, and history.
 - Returns, refunds, and buyer support.
 
-### Merchant experience
+#### Merchant experience
 - Merchant onboarding and verification.
 - Business and ownership credentials.
 - Storefront creation and management.
@@ -216,7 +220,7 @@ This catalogue preserves the feature ideas discussed so far. Inclusion means the
 - Settlement and payout reporting.
 - Reputation and performance monitoring.
 
-### Transaction and fulfilment operations
+#### Transaction and fulfilment operations
 - Payment processing and transaction records.
 - Buyer and seller protection workflows.
 - Refunds, returns, and chargebacks.
@@ -228,7 +232,7 @@ This catalogue preserves the feature ideas discussed so far. Inclusion means the
 - Delivery confirmation.
 - Fulfilment performance monitoring.
 
-### Commerce models
+#### Commerce models
 - Retail and direct purchases.
 - Wholesale and bulk orders.
 - Business-to-business purchasing.
@@ -237,9 +241,9 @@ This catalogue preserves the feature ideas discussed so far. Inclusion means the
 - Preorders.
 - Promotions and bundles.
 
-## 7. Restaurants and food ordering
+### Restaurants and food ordering
 
-### Customer experience
+#### Customer experience
 - Restaurant discovery.
 - Verified restaurant profiles.
 - Menus, photographs, descriptions, and prices.
@@ -252,7 +256,7 @@ This catalogue preserves the feature ideas discussed so far. Inclusion means the
 - Order status and tracking.
 - Repeat orders and order history.
 
-### Restaurant operations
+#### Restaurant operations
 - Restaurant onboarding and verification.
 - Menu and availability management.
 - Order acceptance and rejection.
@@ -261,16 +265,16 @@ This catalogue preserves the feature ideas discussed so far. Inclusion means the
 - Revenue and order analytics.
 - Feedback and complaint management.
 
-### Delivery
+#### Delivery
 - Delivery partner discovery and assignment.
 - Delivery tracking.
 - Proof of delivery.
 - Delivery ratings.
 - Failed-delivery and refund workflows.
 
-## 8. On-demand services and transportation
+### On-demand services and transportation
 
-### Service marketplace
+#### Service marketplace
 - Verified provider profiles.
 - Service categories and descriptions.
 - Pricing and quotations.
@@ -284,7 +288,7 @@ This catalogue preserves the feature ideas discussed so far. Inclusion means the
 - Cancellation and rescheduling.
 - Complaints and dispute handling.
 
-### Potential service categories
+#### Potential service categories
 - Home cleaning.
 - Repairs and maintenance.
 - Plumbing and electrical services.
@@ -295,8 +299,9 @@ This catalogue preserves the feature ideas discussed so far. Inclusion means the
 - Personal assistance.
 - Other local and professional services.
 
-### Mobility and ride-hailing
+#### Transportation and dispatch services
 - Ride requests and fare estimates.
+- Dispatch-rider booking and assignment.
 - Driver assignment.
 - Driver, vehicle, and relevant credential verification.
 - Vehicle categories.
@@ -307,7 +312,17 @@ This catalogue preserves the feature ideas discussed so far. Inclusion means the
 - Driver earnings and payout reporting.
 - Trip disputes and support.
 
-## 9. Meetings, appointments, and collaboration
+### Travel and flight booking
+
+- Flight discovery and search.
+- Route, schedule, fare, and available-itinerary comparison.
+- Flight booking and reservation management.
+- Booking confirmations, tickets, and travel records.
+- Seat, baggage, and passenger-detail management where supported.
+- Booking changes, cancellations, refunds, and provider support.
+- Airline and travel-provider profiles, verification, and service information.
+
+## 6. Meetings, appointments, and collaboration
 
 ### Meetings
 - One-to-one and group video meetings.
@@ -338,7 +353,7 @@ This catalogue preserves the feature ideas discussed so far. Inclusion means the
 - Collaborative sessions.
 - External productivity integrations.
 
-## 10. Events, movie parties, and conferences
+## 7. Events, movie parties, and conferences
 
 ### Events
 - Public and private events.
@@ -371,7 +386,7 @@ This catalogue preserves the feature ideas discussed so far. Inclusion means the
 - Recordings subject to consent and rights.
 - Watch parties, listening parties, and community gatherings.
 
-## 11. Finance and payments
+## 8. Finance and payments
 
 ### Personal payments
 - Payment methods and provider integrations.
@@ -405,7 +420,7 @@ This catalogue preserves the feature ideas discussed so far. Inclusion means the
 
 The terms wallet, stored value, payment processing, transfers, escrow, and custody describe different activities. Their legal, technical, and operational treatment must be assessed separately in each market.
 
-## 12. Creator economy and monetisation
+## 9. Creator economy and monetisation
 
 ### Revenue mechanisms
 - Advertising revenue share.
@@ -440,7 +455,7 @@ The terms wallet, stored value, payment processing, transfers, escrow, and custo
 - Rights, policy, safety, legal, and payment checks.
 - Clear distinction between eligibility and actual earnings.
 
-## 13. Advertising and business promotion
+## 10. Advertising and business promotion
 - Advertising accounts.
 - Sponsored social posts.
 - Sponsored videos and media placements.
@@ -454,7 +469,7 @@ The terms wallet, stored value, payment processing, transfers, escrow, and custo
 - Advertiser verification and brand-safety controls.
 - Clear labelling of paid placements.
 
-## 14. Search, discovery, and recommendations
+## 11. Search, discovery, and recommendations
 - Global search entry point.
 - People and profile search.
 - Business and merchant search.
@@ -468,7 +483,7 @@ The terms wallet, stored value, payment processing, transfers, escrow, and custo
 - Separate ranking and relevance models for different verticals.
 - User controls for personalisation and recommendation preferences.
 
-## 15. Trust, safety, verification, and governance
+## 12. Trust, safety, verification, and governance
 
 ### HDIP and credential integration
 - Passport connection.
@@ -501,7 +516,7 @@ The terms wallet, stored value, payment processing, transfers, escrow, and custo
 
 Identity verification does not itself guarantee honesty, competence, product authenticity, or service quality. Those require separate controls and evidence.
 
-## 16. Notifications and communication infrastructure
+## 13. Notifications and communication infrastructure
 - In-app and push notifications.
 - Email and SMS notifications where appropriate.
 - Messages, mentions, and replies.
@@ -513,7 +528,7 @@ Identity verification does not itself guarantee honesty, competence, product aut
 - Notification preferences.
 - Grouping, prioritisation, and quiet controls.
 
-## 17. Platform administration and operations
+## 14. Platform administration and operations
 - User and account administration.
 - Verification review and monitoring.
 - Merchant and business approvals.
@@ -530,7 +545,7 @@ Identity verification does not itself guarantee honesty, competence, product aut
 - Fraud and risk dashboards.
 - System health and infrastructure-cost monitoring.
 
-## 18. Security, privacy, and technical infrastructure
+## 15. Security, privacy, and technical infrastructure
 - Encryption in transit and at rest.
 - Secure authentication and authorisation.
 - Fine-grained permissions and least privilege.
@@ -546,7 +561,7 @@ Identity verification does not itself guarantee honesty, competence, product aut
 - Data residency and regional controls.
 - Developer APIs and integrations.
 
-## 19. AI-powered platform intelligence
+## 16. AI-powered platform intelligence
 - Personalised discovery and recommendations.
 - Search assistance across content, products, and services.
 - Customer support assistance.
@@ -564,7 +579,7 @@ Identity verification does not itself guarantee honesty, competence, product aut
 
 AI-assisted outputs and actions should be governed by clear policies. Identity, money movement, access, and enforcement require appropriate controls, auditability, and review.
 
-## 20. Accessibility, localisation, and global operations
+## 17. Accessibility, localisation, and global operations
 - Multiple interface languages.
 - Translation and multilingual content support.
 - Regional currencies and payment integrations.
