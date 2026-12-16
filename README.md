@@ -14,9 +14,7 @@ The intended experience spans:
 
 - Social networking and communication
 - Video, music, podcasts, audiobooks, and live streaming
-- Verified product commerce and managed marketplace transactions
-- Restaurants, food ordering, delivery, and on-demand services
-- Transportation and appointment booking
+- Commerce and services: verified product marketplace, restaurants and food ordering, delivery, on-demand services, transportation, dispatch-rider bookings, and travel/flight bookings
 - Meetings, collaboration, events, movie parties, and conferences
 - Payments, creator earnings, merchant settlements, and other financial capabilities
 - Shared trust, safety, identity, privacy, search, and AI infrastructure
