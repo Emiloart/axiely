@@ -322,7 +322,7 @@ This domain brings product commerce, food and restaurant ordering, on-demand ser
 - Booking changes, cancellations, refunds, and provider support.
 - Airline and travel-provider profiles, verification, and service information.
 
-## 6. Meetings, appointments, and collaboration
+## 7. Meetings, appointments, and collaboration
 
 ### Meetings
 - One-to-one and group video meetings.
@@ -353,7 +353,7 @@ This domain brings product commerce, food and restaurant ordering, on-demand ser
 - Collaborative sessions.
 - External productivity integrations.
 
-## 7. Events, movie parties, and conferences
+## 8. Events, movie parties, and conferences
 
 ### Events
 - Public and private events.
@@ -386,7 +386,7 @@ This domain brings product commerce, food and restaurant ordering, on-demand ser
 - Recordings subject to consent and rights.
 - Watch parties, listening parties, and community gatherings.
 
-## 8. Finance and payments
+## 9. Finance and payments
 
 ### Personal payments
 - Payment methods and provider integrations.
@@ -420,7 +420,7 @@ This domain brings product commerce, food and restaurant ordering, on-demand ser
 
 The terms wallet, stored value, payment processing, transfers, escrow, and custody describe different activities. Their legal, technical, and operational treatment must be assessed separately in each market.
 
-## 9. Creator economy and monetisation
+## 10. Creator economy and monetisation
 
 ### Revenue mechanisms
 - Advertising revenue share.
@@ -455,7 +455,7 @@ The terms wallet, stored value, payment processing, transfers, escrow, and custo
 - Rights, policy, safety, legal, and payment checks.
 - Clear distinction between eligibility and actual earnings.
 
-## 10. Advertising and business promotion
+## 11. Advertising and business promotion
 - Advertising accounts.
 - Sponsored social posts.
 - Sponsored videos and media placements.
@@ -469,7 +469,7 @@ The terms wallet, stored value, payment processing, transfers, escrow, and custo
 - Advertiser verification and brand-safety controls.
 - Clear labelling of paid placements.
 
-## 11. Search, discovery, and recommendations
+## 12. Search, discovery, and recommendations
 - Global search entry point.
 - People and profile search.
 - Business and merchant search.
@@ -483,7 +483,7 @@ The terms wallet, stored value, payment processing, transfers, escrow, and custo
 - Separate ranking and relevance models for different verticals.
 - User controls for personalisation and recommendation preferences.
 
-## 12. Trust, safety, verification, and governance
+## 13. Trust, safety, verification, and governance
 
 ### HDIP and credential integration
 - Passport connection.
@@ -516,7 +516,7 @@ The terms wallet, stored value, payment processing, transfers, escrow, and custo
 
 Identity verification does not itself guarantee honesty, competence, product authenticity, or service quality. Those require separate controls and evidence.
 
-## 13. Notifications and communication infrastructure
+## 14. Notifications and communication infrastructure
 - In-app and push notifications.
 - Email and SMS notifications where appropriate.
 - Messages, mentions, and replies.
@@ -528,7 +528,7 @@ Identity verification does not itself guarantee honesty, competence, product aut
 - Notification preferences.
 - Grouping, prioritisation, and quiet controls.
 
-## 14. Platform administration and operations
+## 15. Platform administration and operations
 - User and account administration.
 - Verification review and monitoring.
 - Merchant and business approvals.
@@ -545,7 +545,7 @@ Identity verification does not itself guarantee honesty, competence, product aut
 - Fraud and risk dashboards.
 - System health and infrastructure-cost monitoring.
 
-## 15. Security, privacy, and technical infrastructure
+## 16. Security, privacy, and technical infrastructure
 - Encryption in transit and at rest.
 - Secure authentication and authorisation.
 - Fine-grained permissions and least privilege.
@@ -561,7 +561,7 @@ Identity verification does not itself guarantee honesty, competence, product aut
 - Data residency and regional controls.
 - Developer APIs and integrations.
 
-## 16. AI-powered platform intelligence
+## 17. AI-powered platform intelligence
 - Personalised discovery and recommendations.
 - Search assistance across content, products, and services.
 - Customer support assistance.
@@ -579,7 +579,7 @@ Identity verification does not itself guarantee honesty, competence, product aut
 
 AI-assisted outputs and actions should be governed by clear policies. Identity, money movement, access, and enforcement require appropriate controls, auditability, and review.
 
-## 17. Accessibility, localisation, and global operations
+## 18. Accessibility, localisation, and global operations
 - Multiple interface languages.
 - Translation and multilingual content support.
 - Regional currencies and payment integrations.
