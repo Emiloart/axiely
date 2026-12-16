@@ -16,7 +16,7 @@ The intended experience spans:
 - Video, music, podcasts, audiobooks, and live streaming
 - Commerce and services: verified product marketplace, restaurants and food ordering, delivery, on-demand services, transportation, dispatch-rider bookings, and travel/flight bookings
 - Meetings, collaboration, events, movie parties, and conferences
-- A connected financial system spanning accounts, wallets, ledger and accounting, payments, transaction orchestration, commerce settlements, creator and service earnings, organisation treasury, cross-border finance, and financial intelligence; one coherent user experience can use provider-connected payments, partner-backed financial accounts, or Axiely stored-value accounts where each is justified
+- A connected financial system spanning accounts, wallets, ledger and accounting, payments, transaction orchestration, commerce settlements, creator and service earnings, organisation treasury, cross-border finance, and financial intelligence; one coherent user experience can use provider-connected payments, partner-backed financial accounts, or Axiely stored-value accounts where each is justified. Financial value, spendability, and transaction orchestration are governed by dedicated domain documents
 - Shared trust, safety, identity, privacy, search, and AI infrastructure
 
 ## Identity and verification
@@ -30,6 +30,8 @@ HDIP (Hybrid Decentralised Identity Passport) is intended to provide an identity
 - [Product principles](docs/PRODUCT_PRINCIPLES.md)
 - [Open questions and decisions](docs/OPEN_QUESTIONS.md)
 - [Technical architecture and decision records](docs/TECHNICAL_ARCHITECTURE.md)
+- [Financial value model](docs/FINANCIAL_VALUE_MODEL.md) — entitlement, arrangements, availability, spendability, restrictions, and portability.
+- [Financial transaction orchestration](docs/FINANCIAL_TRANSACTION_ORCHESTRATION.md) — reservations, transaction states, evidence, settlement, recovery, and idempotency.
 - [Contributing guide](CONTRIBUTING.md)
 
 ## Current status
