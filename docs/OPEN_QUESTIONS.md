@@ -37,6 +37,7 @@ This document separates current direction from matters that still require invest
 | D-031 | Mobile client strategy | Flutter is not an approved platform decision. Axiely's media requirements require a comparative evaluation of native-first and cross-platform/hybrid approaches before selection. | Open; Flutter proposal challenged |
 | D-032 | Media-critical client capabilities | Background audio, offline video, live streaming, synchronised watch experiences, media-session integration, downloads, and lifecycle behaviour must be evaluated as core native-platform requirements. | Confirmed architectural constraint |
 | D-033 | Financial ecosystem | Finance is a connected platform system spanning financial accounts and wallets, ledger and accounting, payments and transfers, transaction orchestration and conditional flows, commerce finance, creator and service earnings, organisation treasury, cross-border and multi-currency finance, and financial intelligence and operations. Eligible value should be usable across supported Axiely experiences. | Confirmed product direction; detailed model open |
+| D-034 | Unified hybrid financial experience | Axiely presents one coherent financial experience supported by three complementary underlying modes: provider-connected payments, partner-backed financial accounts, and Axiely stored-value accounts. Use each only where a user journey or operational requirement justifies it; make the underlying arrangement and fund-holding party explicit for every account and transaction. | Confirmed product direction; journey mapping and operating details open |
 
 ## Open product questions
 
@@ -102,10 +103,12 @@ The financial ecosystem scope is confirmed at the product-direction level. The f
 - Which actions require step-up authentication, multiple approvals, or separation of duties?
 
 #### Wallets, ledger, and accounting
+- Which journeys should use provider-connected payments, partner-backed financial accounts, or Axiely stored-value accounts, and what user or operational requirement justifies each choice?
+- For each account and transaction type, which party holds or controls the funds, and how is that arrangement disclosed accurately to the user?
 - What financial account and wallet types are required for individuals, organisations, merchants, creators, and service providers?
 - Which balance states are needed, and how are available funds, pending earnings, reserves, holds, and obligations represented?
 - What accounting model, journal structure, transaction identifiers, correction procedures, and audit requirements should govern the authoritative ledger?
-- How are platform-recorded entitlements distinguished from funds held or controlled by external financial partners?
+- How are platform-recorded entitlements distinguished from funds held or controlled by external financial partners, including where a single user experience spans more than one arrangement?
 - How are ledger records reconciled with payment, banking, and payout providers, and how are discrepancies investigated and resolved?
 
 #### Payments and transaction orchestration
@@ -135,6 +138,9 @@ The financial ecosystem scope is confirmed at the product-direction level. The f
 - What support, investigation, audit, reporting, and partner-oversight workflows are required?
 
 #### Operating model and market enablement
+- Which payment and account capabilities can be delivered through provider-connected payments without creating a customer-held balance?
+- Which partner-backed account capabilities require a licensed financial institution or authorised partner, and what responsibilities remain with Axiely?
+- Under what conditions, if any, should Axiely stored-value accounts be used, and what legal, safeguarding, settlement, and operational requirements apply?
 - Which financial activities are performed by Axiely, and which are performed by external financial institutions or licensed providers?
 - Who legally holds or controls funds at each stage of each transaction type?
 - What role does Axiely assume in payment collection, marketplace intermediation, conditional releases, and settlement?
