@@ -88,3 +88,9 @@ Keep initial onboarding and the core installation lean. Optional experience modu
 ## Media capabilities are architectural requirements
 
 Background audio, offline video, live streaming, synchronised watch experiences, media-session controls, downloads, playback continuity, and platform-specific lifecycle behaviour must be treated as first-class architectural requirements. Do not assume a cross-platform UI framework can satisfy these requirements without measurable validation. Native platform capabilities and failure behaviour must be evaluated before approving the mobile application architecture.
+
+## 17. Finance is a connected platform system
+
+Treat finance as shared infrastructure for the economic activity across Axiely, not as an isolated wallet feature. Financial accounts, ledger records, payments, transaction orchestration, commerce settlements, creator and service earnings, organisation treasury, cross-border capabilities, and financial intelligence should form a coherent system. Value earned in one experience should be usable in other supported experiences, subject to the relevant transaction, account, and market rules.
+
+The financial model must preserve clear account ownership, role-scoped authority, traceable accounting records, transparent transaction outcomes, and reconciliation. Global product coherence must coexist with market-specific currencies, payment networks, partners, and operating requirements. This principle establishes product direction; it does not pre-approve custody, regulated activities, providers, technical implementation, or market availability.
