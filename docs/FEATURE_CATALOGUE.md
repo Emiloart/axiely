@@ -388,37 +388,98 @@ This domain brings product commerce, food and restaurant ordering, on-demand ser
 
 ## 9. Finance and payments
 
-### Personal payments
-- Payment methods and provider integrations.
-- Platform wallet concept.
-- Deposits and withdrawals through supported providers.
-- Payments and transfers where legally supported.
-- Transaction history.
-- Receipts and refunds.
-- Spending records and statements.
+Axiely's finance domain is intended to operate as a connected financial system for the economic activity taking place across the platform, not merely as a wallet attached to an application. It should connect individuals, creators, merchants, service providers, customers, and organisations through coherent financial accounts, transaction records, payment flows, earnings, settlements, and financial administration.
 
-### Business and creator money flows
-- Merchant balances and settlements.
-- Creator earnings and balances.
-- Service-provider earnings.
-- Tips and gifts.
-- Subscriptions and memberships.
-- Video, music, podcast, and other eligible media revenue.
-- Paid content and event revenue.
-- Commission and fee statements.
-- Payout requests and schedules.
+The capabilities below describe the long-term product scope. They do not approve a particular custody model, financial institution, payment provider, regulatory classification, technical implementation, or launch market.
 
-### Financial controls and operations
-- Transaction reconciliation.
-- Fraud and suspicious-activity monitoring.
-- Chargeback handling.
-- Refund and reserve rules.
-- Transaction limits.
-- Financial audit trails.
-- Compliance workflows.
-- Partner and licensed-provider integrations.
+### Identity and financial accounts
+- Financial accounts associated with the platform's individual and organisation account model.
+- HDIP-backed identity and relevant verified attributes as inputs to financial onboarding and role assurance, without treating identity verification as a substitute for financial due diligence.
+- Financial account relationships for individuals, creators, merchants, service providers, and organisations.
+- Role- and organisation-scoped permissions for viewing financial information, initiating transactions, managing payment methods, and administering accounts.
+- Clear separation of personal and organisation financial contexts.
+- Financial account status, verification state, restrictions, and relevant activity history.
 
-The terms wallet, stored value, payment processing, transfers, escrow, and custody describe different activities. Their legal, technical, and operational treatment must be assessed separately in each market.
+### Wallets and balances
+- Wallet experiences for supported individual and organisation use cases.
+- Visibility into available funds, pending earnings, reserved amounts, and other relevant balance states.
+- Financial activity and balance views that distinguish platform-recorded entitlements from funds held or controlled by external financial partners.
+- Deposits, withdrawals, and supported payment methods.
+- Transaction histories, receipts, statements, and spending records.
+- Connected use of eligible earnings and funds across supported Axiely experiences.
+
+### Ledger and accounting
+- An authoritative financial record of transactions, account movements, obligations, fees, earnings, and settlements.
+- Accounting entries that represent the financial effects of activity across the platform.
+- Traceable links between commercial activity, transaction records, parties, and resulting financial entitlements.
+- Support for pending, available, reserved, settled, reversed, and otherwise adjusted positions as the detailed model requires.
+- Reconciliation between platform records and external payment, banking, and payout providers.
+- Financial audit trails, reporting, and controlled correction procedures.
+
+### Payments and transfers
+- Payment collection for products, food orders, bookings, services, events, subscriptions, and other eligible activities.
+- Payments between supported participants and transfers between eligible financial accounts.
+- Deposits and withdrawals through supported financial networks.
+- Recurring payments and subscription collection.
+- Refunds, reversals, chargebacks, failed payments, and payment-status tracking.
+- Payment orchestration across providers and payment methods.
+- Multi-currency payment experiences and local payment methods as supported in each market.
+
+### Transaction orchestration and conditional money flows
+- Transaction-level allocation and splitting among multiple entitled parties, including merchants, creators, collaborators, service providers, delivery participants, and Axiely where applicable.
+- Commission, fee, royalty, and revenue-share calculations.
+- Conditional financial obligations and releases linked to defined events, fulfilment, milestones, attendance, or other transaction conditions.
+- Holds, reserves, adjustments, refunds, reversals, and dispute-related outcomes.
+- Transaction state and entitlement tracking across the complete lifecycle.
+- Transparent presentation of amounts, deductions, fees, and expected settlement outcomes.
+
+### Commerce finance
+- Buyer payments and merchant settlement workflows.
+- Restaurant order collection and restaurant settlement.
+- Transportation, dispatch, and delivery payment flows.
+- Service-provider booking payments and earnings.
+- Marketplace transaction allocation, fulfilment-linked payment conditions, refunds, returns, disputes, and chargebacks.
+- Seller, restaurant, driver, and service-provider earnings and payout reporting.
+- Support for different commercial models and fulfilment arrangements.
+
+### Creator and service earnings
+- Earnings from advertising revenue share, subscriptions, memberships, tips, gifts, paid content, media, events, affiliate activity, and eligible services.
+- Revenue attribution across creators, collaborators, rights holders, and other entitled parties.
+- Royalties, commissions, platform fees, and other deductions.
+- Earnings statements, balances, payout requests, schedules, and settlement history.
+- Use of eligible earnings across supported Axiely services and commerce experiences.
+
+### Organisation treasury
+- Organisation financial accounts and treasury views.
+- Budgets, spending categories, and allocation controls.
+- Role-based financial permissions.
+- Approval workflows for withdrawals, payments, transfers, and other sensitive financial actions.
+- Multi-person approval and separation-of-duties controls where configured.
+- Organisation expenditure, incoming revenue, payroll-related workflows, and financial reporting.
+- Financial activity history and accountability across organisation members.
+
+### Cross-border and multi-currency finance
+- Financial experiences that support multiple currencies.
+- Currency-aware balances, pricing, statements, and transaction records.
+- Currency conversion and cross-border payments or settlements through supported arrangements.
+- Local payment methods, payout networks, financial partners, and market-specific operating rules.
+- Clear treatment of conversion rates, fees, timing, and the currencies involved in each transaction.
+- A globally coherent financial model that can accommodate market-specific integrations and operating requirements.
+
+### Financial intelligence, risk, and operations
+- Spending, earnings, revenue, and cash-flow insights.
+- Merchant, creator, service-provider, and organisation financial reporting.
+- Transaction reconciliation and exception management.
+- Fraud, suspicious-activity, and anomaly monitoring.
+- Transaction limits, reserves, refunds, chargebacks, and negative-balance policies.
+- Financial support, complaints, disputes, and investigation workflows.
+- Compliance operations, auditability, and partner oversight.
+- Financial dashboards and operational controls.
+
+The intended experience is interconnected: eligible creator earnings may be used for purchases or bookings; merchants and service providers may receive settlements and use their funds elsewhere in Axiely; and organisations may manage revenue, budgets, payments, and authorised expenditure through the same financial environment.
+
+The terms wallet, stored value, payment processing, transfers, custody, escrow, and settlement describe distinct activities. The product scope does not predetermine which party legally holds funds or performs regulated activities. Those operating arrangements, and the capabilities available in each market, remain subject to separate product, legal, partner, and technical definition.
+
 
 ## 10. Creator economy and monetisation
 
@@ -601,6 +662,7 @@ Each feature area must define:
 - Data collected and privacy boundaries.
 - Verification and trust requirements.
 - Monetisation and fee rules, if applicable.
+- Financial effects, transaction states, entitlements, settlement dependencies, and reconciliation requirements where money is involved.
 - Abuse, fraud, and safety scenarios.
 - Moderation, support, and dispute workflows.
 - Accessibility and localisation needs.
