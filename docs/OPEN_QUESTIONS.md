@@ -36,6 +36,7 @@ This document separates current direction from matters that still require invest
 | D-030 | Social video routing | A video attached to a social post is represented by a preview in the feed and opens in the dedicated video experience. Related videos follow playback; back navigation returns to the originating post. | Confirmed |
 | D-031 | Mobile client strategy | Flutter is not an approved platform decision. Axiely's media requirements require a comparative evaluation of native-first and cross-platform/hybrid approaches before selection. | Open; Flutter proposal challenged |
 | D-032 | Media-critical client capabilities | Background audio, offline video, live streaming, synchronised watch experiences, media-session integration, downloads, and lifecycle behaviour must be evaluated as core native-platform requirements. | Confirmed architectural constraint |
+| D-033 | Financial ecosystem | Finance is a connected platform system spanning financial accounts and wallets, ledger and accounting, payments and transfers, transaction orchestration and conditional flows, commerce finance, creator and service earnings, organisation treasury, cross-border and multi-currency finance, and financial intelligence and operations. Eligible value should be usable across supported Axiely experiences. | Confirmed product direction; detailed model open |
 
 ## Open product questions
 
@@ -91,12 +92,55 @@ This document separates current direction from matters that still require invest
 - How are disputes between customers, merchants, restaurants, drivers, and providers resolved?
 
 ### Finance and monetisation
-- Is the wallet a stored-value product, a payment interface, or a ledger of balances held by licensed partners?
-- Which licensed financial institutions and payment providers are required in each market?
-- Which financial activities will the platform itself perform, and which will partners perform?
-- How are creator, merchant, and service-provider earnings calculated and settled?
-- What are the rules for reserves, refunds, chargebacks, taxes, and negative balances?
-- Which monetisation methods are available to each account role and jurisdiction?
+
+The financial ecosystem scope is confirmed at the product-direction level. The following questions concern its detailed operating, policy, and technical definition; they do not narrow the approved long-term scope.
+
+#### Financial accounts, identity, and authority
+- How do financial accounts map to individual and organisation accounts, and how are personal and organisation contexts kept distinct?
+- Which HDIP attributes support financial onboarding and role assurance, and what additional financial due diligence is required?
+- Which roles can view balances, add or remove payment methods, initiate payments, transfer funds, request withdrawals, or administer financial accounts?
+- Which actions require step-up authentication, multiple approvals, or separation of duties?
+
+#### Wallets, ledger, and accounting
+- What financial account and wallet types are required for individuals, organisations, merchants, creators, and service providers?
+- Which balance states are needed, and how are available funds, pending earnings, reserves, holds, and obligations represented?
+- What accounting model, journal structure, transaction identifiers, correction procedures, and audit requirements should govern the authoritative ledger?
+- How are platform-recorded entitlements distinguished from funds held or controlled by external financial partners?
+- How are ledger records reconciled with payment, banking, and payout providers, and how are discrepancies investigated and resolved?
+
+#### Payments and transaction orchestration
+- Which payment, transfer, deposit, withdrawal, and recurring-payment journeys are required across Axiely's experiences?
+- How should transaction lifecycles represent authorisation, collection, allocation, fulfilment, settlement, refund, reversal, chargeback, failure, and dispute?
+- How are multi-party splits, commissions, royalties, fees, and other entitlements calculated and recorded?
+- Which events or conditions can trigger a hold, release, adjustment, or reversal of funds?
+- How should idempotency, duplicate requests, retries, partial failures, and asynchronous provider notifications be handled?
+
+#### Commerce, earnings, and organisation treasury
+- How do payment and settlement workflows differ across product marketplace purchases, restaurants, delivery, transportation, service bookings, subscriptions, and events?
+- Which party is responsible for each payment, fulfilment, refund, dispute, chargeback, and settlement obligation?
+- How are creator and collaborator earnings attributed, calculated, reported, and paid?
+- What treasury, budgeting, payroll-related, expenditure, and approval workflows do organisations require?
+- Which transactions or withdrawals require dual control or approval by multiple organisation owners?
+
+#### Cross-border and multi-currency finance
+- How should multi-currency accounts, balances, pricing, statements, conversion, and settlement be represented?
+- Which cross-border payment and payout corridors, currencies, and local payment methods should be supported over time?
+- How are exchange rates, conversion timing, fees, rounding, and currency exposure disclosed and reconciled?
+- How should market-specific partners, financial networks, onboarding requirements, limits, and operating rules integrate with the global financial model?
+
+#### Financial intelligence, risk, and operations
+- Which spending, earnings, revenue, cash-flow, and performance insights should be available to each account role?
+- What fraud, suspicious-activity, transaction-monitoring, and anomaly-detection controls are required?
+- What are the policies for reserves, refunds, chargebacks, negative balances, transaction limits, and financial disputes?
+- What support, investigation, audit, reporting, and partner-oversight workflows are required?
+
+#### Operating model and market enablement
+- Which financial activities are performed by Axiely, and which are performed by external financial institutions or licensed providers?
+- Who legally holds or controls funds at each stage of each transaction type?
+- What role does Axiely assume in payment collection, marketplace intermediation, conditional releases, and settlement?
+- Which capabilities can be enabled in each market, under which operating arrangements and approvals?
+- How are providers evaluated, monitored, replaced, and kept from becoming an architectural single point of failure?
+- What market-entry evidence is required before enabling a financial capability in a jurisdiction?
 
 ### Meetings, events, and collaboration
 - What are the meeting size, duration, recording, and storage limits?
